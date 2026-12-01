@@ -12,7 +12,7 @@ Profil de l'utilisateur : développeur PHP, SQL intermédiaire, **débutant** en
 
 ## Conventions
 
-- Code, noms de fichiers, identifiants, commits, PR et documentation du projet : **en anglais**. Échanges avec l'assistant : en français.
+- Code, noms de fichiers, identifiants, commits, PR et documentation du projet : **en anglais**. Exceptions en français : les échanges avec l'assistant et les fiches de révision de `docs/learning/`.
 - **Aucune mention de génération par IA** dans le code, les commentaires, les commits, les PR ou la documentation (pas de `Co-Authored-By` d'IA, pas de signature).
 - **Commits conventionnels** : `type(scope): description` à l'impératif, en anglais (`feat`, `fix`, `chore`, `docs`, `test`, `refactor`, `ci`, `build`). Exemple : `build(docker): add php-fpm image`.
 - **Git** : trunk-based. `main` toujours vert. Une branche courte par tâche (`feat/...`, `chore/...`, `ci/...`), une PR vers `main` même en solo, merge par squash après CI verte.
@@ -30,11 +30,11 @@ Chaque tâche suit les 7 étapes, dans l'ordre :
 4. **Discussion** : compromis, alternatives, validation.
 5. **Implémentation** : par l'utilisateur, sur une branche dédiée.
 6. **Revue** : relecture (`@reviewer`), corrections.
-7. **Note d'apprentissage** : l'utilisateur rédige 5 à 10 lignes dans `docs/learning/T0.x-<slug>.md` (en anglais) une fois la tâche mergée.
+7. **Fiche de révision** : une fois la tâche mergée, l'assistant rédige une fiche de révision détaillée **en français** dans `docs/learning/T0.x-revision.md` (concepts, commandes, résultats réels, erreurs rencontrées, questions d'auto-évaluation). L'utilisateur la relit, pose ses questions et répond aux questions d'auto-évaluation. La fiche est commitée via une PR (`docs: add T0.x revision sheet`).
 
 Cas de blocage : en cas d'erreur inattendue, passer par `@debugger` plutôt que de deviner.
 
-> Note : `docs/learning/` est un dossier de notes personnelles (convention du plan, non prévue dans l'arborescence d'`architect.md`). Il est créé par l'utilisateur lors de T0.1.
+> Note : `docs/learning/` est un dossier de fiches de révision personnelles (convention du plan, non prévue dans l'arborescence d'`architect.md`), rédigées en français. Dans la suite de ce fichier, la rubrique « Note d'apprentissage attendue » de chaque tâche décrit le **contenu** que la fiche de révision doit couvrir.
 
 ## Vue d'ensemble de T0 (semaines 1-2, ~30 h)
 
